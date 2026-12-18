@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0079-word-search) |
 | [0126-word-ladder-ii](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0126-word-ladder-ii) |
 | [0205-isomorphic-strings](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0205-isomorphic-strings) |
@@ -477,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0062-unique-paths) |
+| [0067-add-binary](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0263-ugly-number) |
@@ -646,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0268-missing-number) |
@@ -693,6 +696,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/nitinbhandari912/LeetCode-Questions/tree/master/0415-add-strings) |
